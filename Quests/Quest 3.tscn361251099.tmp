@@ -1,0 +1,383 @@
+[gd_scene load_steps=18 format=3 uid="uid://pjx3ekn51sqm"]
+
+[ext_resource type="Script" uid="uid://bb2aq3y0eam1y" path="res://Levels/fase3_scripts/quest_3.gd" id="1_s5tg1"]
+[ext_resource type="Script" uid="uid://1rmpu2kh1hh5" path="res://Levels/fase3_scripts/SlotResposta.gd" id="2_nx3ka"]
+[ext_resource type="Script" uid="uid://cxl8ex7vnlo2t" path="res://Levels/fase3_scripts/OpcaoResposta.gd" id="3_l0pfe"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nx3ka"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_87q6f"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s0dij"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r0xvf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jd0fp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t1023"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dsxxg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_20ioa"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tpx8l"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l0pfe"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nx3ka"]
+bg_color = Color(0.158472, 0.158472, 0.158472, 0.768627)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l0pfe"]
+bg_color = Color(0.0588235, 0.141176, 0.160784, 0.360784)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s0dij"]
+bg_color = Color(0.0588235, 0.141176, 0.160784, 0.360784)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_r0xvf"]
+bg_color = Color(0.0588235, 0.141176, 0.160784, 0.360784)
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -43.0
+offset_top = 10.0
+offset_right = 71.0
+offset_bottom = 74.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_s5tg1")
+
+[node name="FeedbackLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 284.0
+offset_top = 8.0
+offset_right = 324.0
+offset_bottom = 42.0
+scale = Vector2(1.40112, 1.40112)
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BotaoVerificar" type="TouchScreenButton" parent="."]
+position = Vector2(580, 413)
+scale = Vector2(15.7091, 4.98064)
+shape = SubResource("RectangleShape2D_nx3ka")
+
+[node name="ContainerOpcoes" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 297.0
+offset_top = 304.0
+offset_right = 785.0
+offset_bottom = 344.0
+scale = Vector2(1.40112, 1.40112)
+mouse_filter = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="OpcaoResposta1" type="TouchScreenButton" parent="ContainerOpcoes"]
+position = Vector2(28.5486, 12.1331)
+shape = SubResource("RectangleShape2D_87q6f")
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta1"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -17.0
+offset_right = 20.0
+offset_bottom = 17.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="OpcaoResposta2" type="TouchScreenButton" parent="ContainerOpcoes"]
+position = Vector2(78.5486, 12.1331)
+shape = SubResource("RectangleShape2D_s0dij")
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta2"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -17.0
+offset_right = 20.0
+offset_bottom = 17.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="OpcaoResposta3" type="TouchScreenButton" parent="ContainerOpcoes"]
+position = Vector2(128.549, 12.1331)
+shape = SubResource("RectangleShape2D_r0xvf")
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta3"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -17.0
+offset_right = 20.0
+offset_bottom = 17.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="OpcaoResposta4" type="TouchScreenButton" parent="ContainerOpcoes"]
+position = Vector2(178.549, 12.1331)
+shape = SubResource("RectangleShape2D_jd0fp")
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta4"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -17.0
+offset_right = 20.0
+offset_bottom = 17.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="OpcaoResposta5" type="TouchScreenButton" parent="ContainerOpcoes"]
+position = Vector2(228.549, 12.1331)
+shape = SubResource("RectangleShape2D_t1023")
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta5"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -17.0
+offset_right = 20.0
+offset_bottom = 17.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="OpcaoResposta6" type="TouchScreenButton" parent="ContainerOpcoes"]
+position = Vector2(278.549, 12.1331)
+shape = SubResource("RectangleShape2D_dsxxg")
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta6"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -17.0
+offset_right = 20.0
+offset_bottom = 17.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="OpcaoResposta7" type="TouchScreenButton" parent="ContainerOpcoes"]
+position = Vector2(328.549, 12.1331)
+shape = SubResource("RectangleShape2D_20ioa")
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta7"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -17.0
+offset_right = 20.0
+offset_bottom = 17.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="OpcaoResposta8" type="TouchScreenButton" parent="ContainerOpcoes"]
+position = Vector2(378.549, 12.1331)
+shape = SubResource("RectangleShape2D_tpx8l")
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta8"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -17.0
+offset_right = 20.0
+offset_bottom = 17.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="BotaoProximoNivel" type="TouchScreenButton" parent="."]
+position = Vector2(567, 28)
+scale = Vector2(5.58276, 1.6206)
+shape = SubResource("RectangleShape2D_l0pfe")
+
+[node name="LabelVerificar" type="Label" parent="."]
+layout_mode = 0
+offset_left = 426.0
+offset_top = 366.0
+offset_right = 664.0
+offset_bottom = 439.0
+scale = Vector2(1.29626, 1.29626)
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_nx3ka")
+text = " Aperte aqui para
+ verificar a resposta"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ContainerEquacoes" type="VBoxContainer" parent="."]
+layout_mode = 2
+offset_left = 489.0
+offset_top = 68.0
+offset_right = 490.0
+offset_bottom = 229.0
+scale = Vector2(1.29626, 1.29626)
+
+[node name="EquacaoLabel1" type="Label" parent="ContainerEquacoes"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+
+[node name="EquacaoLabel2" type="Label" parent="ContainerEquacoes"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+
+[node name="EquacaoLabel3" type="Label" parent="ContainerEquacoes"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+
+[node name="BoxX" type="VBoxContainer" parent="."]
+layout_mode = 2
+offset_left = 476.0
+offset_top = 226.0
+offset_right = 506.0
+offset_bottom = 261.0
+scale = Vector2(1.29626, 1.29626)
+
+[node name="SlotX" type="TouchScreenButton" parent="BoxX"]
+script = ExtResource("2_nx3ka")
+
+[node name="LabelResposta" type="Label" parent="BoxX/SlotX"]
+offset_left = -6.0
+offset_top = 2.0
+offset_right = 34.0
+offset_bottom = 36.0
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_l0pfe")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="BoxX/SlotX"]
+offset_left = -37.801
+offset_right = -4.80096
+offset_bottom = 34.0
+theme_override_font_sizes/font_size = 24
+text = "x ="
+
+[node name="BoxY" type="VBoxContainer" parent="."]
+layout_mode = 2
+offset_left = 585.0
+offset_top = 221.0
+offset_right = 615.0
+offset_bottom = 256.0
+scale = Vector2(1.29626, 1.29626)
+
+[node name="SlotY" type="TouchScreenButton" parent="BoxY"]
+position = Vector2(-84.0881, 3.85725)
+script = ExtResource("2_nx3ka")
+
+[node name="LabelResposta" type="Label" parent="BoxY/SlotY"]
+offset_left = 82.5452
+offset_top = -0.771469
+offset_right = 122.545
+offset_bottom = 33.2285
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_s0dij")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="BoxY/SlotY"]
+offset_left = 48.6015
+offset_top = -3.0858
+offset_right = 81.6015
+offset_bottom = 30.9142
+theme_override_font_sizes/font_size = 24
+text = "y ="
+
+[node name="BoxZ" type="VBoxContainer" parent="."]
+layout_mode = 2
+offset_left = 692.0
+offset_top = 220.0
+offset_right = 722.0
+offset_bottom = 255.0
+scale = Vector2(1.29626, 1.29626)
+
+[node name="SlotZ" type="TouchScreenButton" parent="BoxZ"]
+position = Vector2(-166.633, 4.62871)
+script = ExtResource("2_nx3ka")
+
+[node name="LabelResposta" type="Label" parent="BoxZ/SlotZ"]
+offset_left = 161.233
+offset_top = -0.771484
+offset_right = 201.233
+offset_bottom = 33.2285
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_r0xvf")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="BoxZ/SlotZ"]
+offset_left = 130.375
+offset_top = -2.31439
+offset_right = 161.375
+offset_bottom = 31.6856
+theme_override_font_sizes/font_size = 24
+text = "z ="
+
+[connection signal="pressed" from="BotaoVerificar" to="." method="_on_verificar_pressed"]

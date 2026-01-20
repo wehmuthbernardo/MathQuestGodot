@@ -1,0 +1,241 @@
+[gd_scene load_steps=6 format=3 uid="uid://pjx3ekn51sqm"]
+
+[ext_resource type="Script" uid="uid://bb2aq3y0eam1y" path="res://Scripts/quest_3.gd" id="1_s5tg1"]
+[ext_resource type="Script" uid="uid://1rmpu2kh1hh5" path="res://Scripts/SlotResposta.gd" id="2_nx3ka"]
+[ext_resource type="Script" uid="uid://cxl8ex7vnlo2t" path="res://Scripts/OpcaoResposta.gd" id="3_l0pfe"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nx3ka"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l0pfe"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -43.0
+offset_top = 10.0
+offset_right = -43.0
+offset_bottom = 10.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_s5tg1")
+
+[node name="ContainerPrincipal" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 454.0
+offset_top = 58.0
+offset_right = 494.0
+offset_bottom = 219.0
+
+[node name="ContainerIncognitas" type="VBoxContainer" parent="ContainerPrincipal"]
+layout_mode = 2
+
+[node name="BoxX" type="VBoxContainer" parent="ContainerPrincipal/ContainerIncognitas"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ContainerPrincipal/ContainerIncognitas/BoxX"]
+layout_mode = 2
+text = "x ="
+
+[node name="SlotX" type="Panel" parent="ContainerPrincipal/ContainerIncognitas/BoxX"]
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+script = ExtResource("2_nx3ka")
+
+[node name="LabelResposta" type="Label" parent="ContainerPrincipal/ContainerIncognitas/BoxX/SlotX"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 22.0
+
+[node name="BoxY" type="VBoxContainer" parent="ContainerPrincipal/ContainerIncognitas"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ContainerPrincipal/ContainerIncognitas/BoxY"]
+layout_mode = 2
+text = "y ="
+
+[node name="SlotY" type="Panel" parent="ContainerPrincipal/ContainerIncognitas/BoxY"]
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+script = ExtResource("2_nx3ka")
+
+[node name="LabelResposta" type="Label" parent="ContainerPrincipal/ContainerIncognitas/BoxY/SlotY"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 22.0
+
+[node name="BoxZ" type="VBoxContainer" parent="ContainerPrincipal/ContainerIncognitas"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ContainerPrincipal/ContainerIncognitas/BoxZ"]
+layout_mode = 2
+text = "z ="
+
+[node name="SlotZ" type="Panel" parent="ContainerPrincipal/ContainerIncognitas/BoxZ"]
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+script = ExtResource("2_nx3ka")
+
+[node name="LabelResposta" type="Label" parent="ContainerPrincipal/ContainerIncognitas/BoxZ/SlotZ"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 22.0
+
+[node name="ContainerEquacoes" type="VBoxContainer" parent="ContainerPrincipal"]
+layout_mode = 2
+
+[node name="EquacaoLabel1" type="Label" parent="ContainerPrincipal/ContainerEquacoes"]
+layout_mode = 2
+
+[node name="EquacaoLabel2" type="Label" parent="ContainerPrincipal/ContainerEquacoes"]
+layout_mode = 2
+
+[node name="EquacaoLabel3" type="Label" parent="ContainerPrincipal/ContainerEquacoes"]
+layout_mode = 2
+
+[node name="FeedbackLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 403.0
+offset_top = 14.0
+offset_right = 443.0
+offset_bottom = 37.0
+scale = Vector2(1.08089, 1.08089)
+
+[node name="BotaoVerificar" type="TouchScreenButton" parent="."]
+position = Vector2(596, 325)
+scale = Vector2(7.47206, 2.33103)
+shape = SubResource("RectangleShape2D_nx3ka")
+
+[node name="ContainerOpcoes" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 334.0
+offset_top = 240.0
+offset_right = 822.0
+offset_bottom = 280.0
+scale = Vector2(1.08089, 1.08089)
+mouse_filter = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="OpcaoResposta1" type="Panel" parent="ContainerOpcoes"]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta1"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 17.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OpcaoResposta2" type="Panel" parent="ContainerOpcoes"]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta2"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 17.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OpcaoResposta3" type="Panel" parent="ContainerOpcoes"]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta3"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 17.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OpcaoResposta4" type="Panel" parent="ContainerOpcoes"]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta4"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 17.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OpcaoResposta5" type="Panel" parent="ContainerOpcoes"]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta5"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 17.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OpcaoResposta6" type="Panel" parent="ContainerOpcoes"]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta6"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 17.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OpcaoResposta7" type="Panel" parent="ContainerOpcoes"]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta7"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 17.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OpcaoResposta8" type="Panel" parent="ContainerOpcoes"]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta8"]
+layout_mode = 0
+offset_left = 0.704263
+offset_right = 40.7043
+offset_bottom = 22.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BotaoProximoNivel" type="TouchScreenButton" parent="."]
+position = Vector2(567, 28)
+scale = Vector2(4.30681, 1.25021)
+shape = SubResource("RectangleShape2D_l0pfe")
+
+[node name="LabelVerificar" type="Label" parent="."]
+layout_mode = 0
+offset_left = 518.0
+offset_top = 298.0
+offset_right = 672.0
+offset_bottom = 347.0
+text = "   Aperte aqui para
+ verificar a resposta"
+
+[connection signal="pressed" from="BotaoVerificar" to="." method="_on_verificar_pressed"]

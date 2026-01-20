@@ -1,0 +1,338 @@
+[gd_scene load_steps=6 format=3 uid="uid://pjx3ekn51sqm"]
+
+[ext_resource type="Script" uid="uid://bb2aq3y0eam1y" path="res://Quests/quest_3.gd" id="1_s5tg1"]
+[ext_resource type="Script" uid="uid://1rmpu2kh1hh5" path="res://Quests/SlotResposta.gd" id="2_nx3ka"]
+[ext_resource type="Script" uid="uid://cxl8ex7vnlo2t" path="res://Quests/OpcaoResposta.gd" id="3_l0pfe"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nx3ka"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l0pfe"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_s5tg1")
+
+[node name="ContainerEquacoes" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 241.0
+offset_top = 56.0
+offset_right = 365.0
+offset_bottom = 156.0
+scale = Vector2(1.57134, 1.57134)
+
+[node name="Equacao1" type="HBoxContainer" parent="ContainerEquacoes"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Termo1_Label" type="Label" parent="ContainerEquacoes/Equacao1"]
+layout_mode = 2
+
+[node name="Termo1_Slot" type="Panel" parent="ContainerEquacoes/Equacao1"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+script = ExtResource("2_nx3ka")
+
+[node name="LabelResposta" type="Label" parent="ContainerEquacoes/Equacao1/Termo1_Slot"]
+layout_mode = 0
+offset_left = -11.0908
+offset_top = -0.636398
+offset_right = 28.9092
+offset_bottom = 21.3636
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Op" type="Label" parent="ContainerEquacoes/Equacao1"]
+layout_mode = 2
+
+[node name="Termo2_Label" type="Label" parent="ContainerEquacoes/Equacao1"]
+layout_mode = 2
+
+[node name="Termo2_Slot" type="Panel" parent="ContainerEquacoes/Equacao1"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+script = ExtResource("2_nx3ka")
+
+[node name="LabelResposta" type="Label" parent="ContainerEquacoes/Equacao1/Termo2_Slot"]
+layout_mode = 0
+offset_left = 4.73151
+offset_top = -1.9092
+offset_right = 44.7315
+offset_bottom = 20.0908
+
+[node name="Equals" type="Label" parent="ContainerEquacoes/Equacao1"]
+layout_mode = 2
+text = "="
+
+[node name="Resultado" type="Label" parent="ContainerEquacoes/Equacao1"]
+layout_mode = 2
+
+[node name="Equacao2" type="HBoxContainer" parent="ContainerEquacoes"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Termo1_Label" type="Label" parent="ContainerEquacoes/Equacao2"]
+layout_mode = 2
+
+[node name="Termo1_Slot" type="Panel" parent="ContainerEquacoes/Equacao2"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+script = ExtResource("2_nx3ka")
+
+[node name="LabelResposta" type="Label" parent="ContainerEquacoes/Equacao2/Termo1_Slot"]
+layout_mode = 0
+offset_left = 3.54638
+offset_top = -1.18043
+offset_right = 43.5464
+offset_bottom = 20.8196
+
+[node name="Op" type="Label" parent="ContainerEquacoes/Equacao2"]
+layout_mode = 2
+
+[node name="Termo2_Label" type="Label" parent="ContainerEquacoes/Equacao2"]
+layout_mode = 2
+
+[node name="Termo2_Slot" type="Panel" parent="ContainerEquacoes/Equacao2"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+script = ExtResource("2_nx3ka")
+
+[node name="LabelResposta" type="Label" parent="ContainerEquacoes/Equacao2/Termo2_Slot"]
+layout_mode = 0
+offset_left = 4.73151
+offset_top = -0.54403
+offset_right = 44.7315
+offset_bottom = 21.456
+
+[node name="Equals" type="Label" parent="ContainerEquacoes/Equacao2"]
+layout_mode = 2
+text = "="
+
+[node name="Resultado" type="Label" parent="ContainerEquacoes/Equacao2"]
+layout_mode = 2
+
+[node name="Equacao3" type="HBoxContainer" parent="ContainerEquacoes"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Termo1_Label" type="Label" parent="ContainerEquacoes/Equacao3"]
+layout_mode = 2
+
+[node name="Termo1_Slot" type="Panel" parent="ContainerEquacoes/Equacao3"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+script = ExtResource("2_nx3ka")
+
+[node name="LabelResposta" type="Label" parent="ContainerEquacoes/Equacao3/Termo1_Slot"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -1.0
+offset_right = 41.0
+offset_bottom = 21.0
+
+[node name="Op" type="Label" parent="ContainerEquacoes/Equacao3"]
+layout_mode = 2
+
+[node name="Termo2_Label" type="Label" parent="ContainerEquacoes/Equacao3"]
+layout_mode = 2
+
+[node name="Termo2_Slot" type="Panel" parent="ContainerEquacoes/Equacao3"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+script = ExtResource("2_nx3ka")
+
+[node name="LabelResposta" type="Label" parent="ContainerEquacoes/Equacao3/Termo2_Slot"]
+layout_mode = 0
+offset_left = 4.73151
+offset_top = -1.08807
+offset_right = 44.7315
+offset_bottom = 20.9119
+
+[node name="Equals" type="Label" parent="ContainerEquacoes/Equacao3"]
+layout_mode = 2
+text = "="
+
+[node name="Resultado" type="Label" parent="ContainerEquacoes/Equacao3"]
+layout_mode = 2
+
+[node name="Equacao4" type="HBoxContainer" parent="ContainerEquacoes"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Termo1_Label" type="Label" parent="ContainerEquacoes/Equacao4"]
+layout_mode = 2
+
+[node name="Termo1_Slot" type="Panel" parent="ContainerEquacoes/Equacao4"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+script = ExtResource("2_nx3ka")
+
+[node name="LabelResposta" type="Label" parent="ContainerEquacoes/Equacao4/Termo1_Slot"]
+layout_mode = 0
+offset_left = 4.81918
+offset_top = -0.359288
+offset_right = 44.8192
+offset_bottom = 21.6407
+
+[node name="Op" type="Label" parent="ContainerEquacoes/Equacao4"]
+layout_mode = 2
+
+[node name="Termo2_Label" type="Label" parent="ContainerEquacoes/Equacao4"]
+layout_mode = 2
+
+[node name="Termo2_Slot" type="Panel" parent="ContainerEquacoes/Equacao4"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+script = ExtResource("2_nx3ka")
+
+[node name="LabelResposta" type="Label" parent="ContainerEquacoes/Equacao4/Termo2_Slot"]
+layout_mode = 0
+offset_left = 7.63796
+offset_top = -1.0
+offset_right = 47.638
+offset_bottom = 21.0
+
+[node name="Equals" type="Label" parent="ContainerEquacoes/Equacao4"]
+layout_mode = 2
+text = "="
+
+[node name="Resultado" type="Label" parent="ContainerEquacoes/Equacao4"]
+layout_mode = 2
+
+[node name="FeedbackLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 202.0
+offset_top = 10.0
+offset_right = 242.0
+offset_bottom = 32.0
+
+[node name="BotaoVerificar" type="TouchScreenButton" parent="."]
+position = Vector2(329, 327)
+scale = Vector2(5.93498, 1.21622)
+shape = SubResource("RectangleShape2D_nx3ka")
+
+[node name="ContainerOpcoes" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 86.0
+offset_top = 241.0
+offset_right = 240.0
+offset_bottom = 281.0
+mouse_filter = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="OpcaoResposta1" type="Panel" parent="ContainerOpcoes"]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta1"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 17.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OpcaoResposta2" type="Panel" parent="ContainerOpcoes"]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta2"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 17.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OpcaoResposta3" type="Panel" parent="ContainerOpcoes"]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta3"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 17.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OpcaoResposta4" type="Panel" parent="ContainerOpcoes"]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta4"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 17.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OpcaoResposta5" type="Panel" parent="ContainerOpcoes"]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta5"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 17.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OpcaoResposta6" type="Panel" parent="ContainerOpcoes"]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta6"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 17.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OpcaoResposta7" type="Panel" parent="ContainerOpcoes"]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta7"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 17.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OpcaoResposta8" type="Panel" parent="ContainerOpcoes"]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+script = ExtResource("3_l0pfe")
+
+[node name="LabelValor" type="Label" parent="ContainerOpcoes/OpcaoResposta8"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 17.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BotaoProximoNivel" type="TouchScreenButton" parent="."]
+position = Vector2(319, 29)
+scale = Vector2(3.98452, 1.15665)
+shape = SubResource("RectangleShape2D_l0pfe")
+
+[connection signal="pressed" from="BotaoVerificar" to="." method="_on_botao_verificar_pressed"]

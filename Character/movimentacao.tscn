@@ -1,0 +1,157 @@
+[gd_scene load_steps=19 format=3 uid="uid://butb4p2o6cv4x"]
+
+[ext_resource type="Script" uid="uid://c3u7cgllp08we" path="res://Character/movimentacao.gd" id="1_kki7f"]
+[ext_resource type="Texture2D" uid="uid://dgj22p3sxnhht" path="res://Art/fov.png" id="4_wfjpv"]
+[ext_resource type="Texture2D" uid="uid://df38tqaf3deup" path="res://Art/Aritmetica.png" id="5_bnpv3"]
+[ext_resource type="Script" uid="uid://cngf3xjt28o4q" path="res://Character/movimentacao_scripts/touch_screen_button.gd" id="5_s2mfb"]
+[ext_resource type="Texture2D" uid="uid://ccpd73mhyj5xq" path="res://Art/Continuar.png" id="6_bnpv3"]
+[ext_resource type="Texture2D" uid="uid://d11brodmxii7l" path="res://Art/Equilibrio.png" id="6_kki7f"]
+[ext_resource type="Texture2D" uid="uid://dohggylgv374d" path="res://Art/icone engrenagem.png" id="6_s2mfb"]
+[ext_resource type="Texture2D" uid="uid://cj7o4j50l0jx" path="res://Art/Equacoes.png" id="7_4jq13"]
+[ext_resource type="Texture2D" uid="uid://do1i7k4pj4wjx" path="res://Art/pergaminho-coletavel-removebg-preview.png" id="9_4jq13"]
+[ext_resource type="Texture2D" uid="uid://gm46gecnegbl" path="res://Art/Camara_da_Aritmetica-removebg-preview.png" id="10_lss2p"]
+[ext_resource type="Texture2D" uid="uid://cebxktmwv7x8h" path="res://Art/Camara_das_Equacoes.png" id="11_4k0ui"]
+[ext_resource type="Texture2D" uid="uid://cwn2rep4grk0x" path="res://Art/seta_preta.png" id="12_4k0ui"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_kki7f"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5iy80"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4jq13"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h2pt1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s2mfb"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hdnxh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_lss2p")
+}],
+"loop": true,
+"name": &"fase1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_4k0ui")
+}],
+"loop": true,
+"name": &"fase3",
+"speed": 5.0
+}]
+
+[node name="CanvasLayer" type="CanvasLayer"]
+layer = 5
+script = ExtResource("1_kki7f")
+
+[node name="TouchScreenButton" type="TouchScreenButton" parent="."]
+position = Vector2(1058, 63)
+scale = Vector2(3.26182, 3.26182)
+shape = SubResource("CircleShape2D_kki7f")
+script = ExtResource("5_s2mfb")
+
+[node name="Sprite2D" type="Sprite2D" parent="TouchScreenButton"]
+modulate = Color(1, 1, 1, 0.933333)
+texture_filter = 1
+position = Vector2(-140.719, 63.4615)
+rotation = 3.14159
+scale = Vector2(0.0998157, -0.101393)
+texture = ExtResource("6_bnpv3")
+flip_h = true
+
+[node name="BotaoSair" type="TouchScreenButton" parent="TouchScreenButton/Sprite2D"]
+process_mode = 3
+position = Vector2(24.572, 139.088)
+scale = Vector2(18.4247, -6.52434)
+shape = SubResource("RectangleShape2D_5iy80")
+
+[node name="BotaoContinuar" type="TouchScreenButton" parent="TouchScreenButton/Sprite2D"]
+process_mode = 3
+position = Vector2(18.4285, -105.828)
+scale = Vector2(43.9923, 9.05687)
+shape = SubResource("RectangleShape2D_4jq13")
+
+[node name="Engrenagem" type="Sprite2D" parent="TouchScreenButton"]
+position = Vector2(0.000305176, 5.72205e-05)
+scale = Vector2(0.0535357, 0.0535356)
+skew = 4.63724e-05
+texture = ExtResource("6_s2mfb")
+
+[node name="DiminuirFov" type="TouchScreenButton" parent="TouchScreenButton"]
+process_mode = 3
+position = Vector2(-158.5, 110.674)
+scale = Vector2(0.461959, 0.461959)
+shape = SubResource("RectangleShape2D_h2pt1")
+action = "zoom_out"
+
+[node name="AumentarFov" type="TouchScreenButton" parent="TouchScreenButton"]
+process_mode = 3
+position = Vector2(-125.39, 110.674)
+scale = Vector2(0.461712, 0.461712)
+shape = SubResource("RectangleShape2D_s2mfb")
+action = "zoom_in"
+
+[node name="Sprite2D2" type="Sprite2D" parent="TouchScreenButton"]
+position = Vector2(-138.88, 135.507)
+scale = Vector2(1.03623, 1.03623)
+texture = ExtResource("4_wfjpv")
+
+[node name="Reliquia1" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(1061.31, 159.449)
+scale = Vector2(0.137427, 0.137427)
+texture = ExtResource("5_bnpv3")
+
+[node name="Reliquia2" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(1063, 245)
+scale = Vector2(0.108804, 0.108804)
+texture = ExtResource("6_kki7f")
+
+[node name="Reliquia3" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(1065, 324)
+scale = Vector2(0.347458, 0.347458)
+texture = ExtResource("7_4jq13")
+
+[node name="Pergaminho" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(1106, 606)
+scale = Vector2(0.287778, 0.287778)
+texture = ExtResource("9_4jq13")
+
+[node name="Button" type="Button" parent="Pergaminho"]
+z_index = -4
+offset_left = -73.0
+offset_top = -83.0
+offset_right = 73.0
+offset_bottom = 83.0
+mouse_default_cursor_shape = 2
+
+[node name="ExplicacaoFase" type="AnimatedSprite2D" parent="."]
+visible = false
+position = Vector2(583, 289)
+sprite_frames = SubResource("SpriteFrames_hdnxh")
+animation = &"fase3"
+
+[node name="Sprite2D" type="Sprite2D" parent="ExplicacaoFase"]
+position = Vector2(205, 233)
+rotation = 3.14159
+scale = Vector2(0.0579134, 0.0579134)
+texture = ExtResource("12_4k0ui")
+
+[node name="Button" type="Button" parent="ExplicacaoFase/Sprite2D"]
+z_index = -3
+offset_left = -254.0
+offset_top = -236.0
+offset_right = 268.0
+offset_bottom = 244.0
+mouse_default_cursor_shape = 2
+
+[connection signal="pressed" from="TouchScreenButton" to="TouchScreenButton" method="toggle_pause"]
+[connection signal="pressed" from="TouchScreenButton/Sprite2D/BotaoSair" to="TouchScreenButton" method="sair_para_menu"]
+[connection signal="pressed" from="TouchScreenButton/Sprite2D/BotaoContinuar" to="TouchScreenButton" method="toggle_pause"]
+[connection signal="pressed" from="Pergaminho/Button" to="." method="_on_button_pergaminho_pressed"]
+[connection signal="pressed" from="ExplicacaoFase/Sprite2D/Button" to="." method="_on_button_explicacao_pressed"]
